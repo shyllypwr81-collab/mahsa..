@@ -1,0 +1,1336 @@
+#main{
+    width: 1520px;
+    height: 2210px;
+    background-color: #f5ece4;
+    position: absolute;
+
+    width: 100%;
+;max-width: 1520px;
+;margin: 0 auto;
+;padding: 0 15px;
+}
+@font-face {
+    ;font-family: mahboubeh;
+    src: url("fonts");
+    Mahboubeh_mehravar.ttf
+    ;format{"ttf"}
+    ;font-weight: 900;
+    ;font-style: normal;
+
+}
+
+
+
+#container{
+    width: 100%;
+    ;max-width: 1520px;
+    ;margin: 0 auto;
+    ;padding: 0 15px;
+}
+
+
+
+
+#background{
+background-color:#f5ece4 ;
+}
+
+
+#part1{
+    width: 1522px;
+    height: 43px;
+    background-color: #191a1c;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+
+
+}
+
+#logo1{
+    position: absolute;
+    top: 8px;
+    left: 1400px;
+}
+
+#free{
+    color: white;
+    font-size: 14px;
+;font-family: ZahraRoosta;
+}
+
+#off{
+    position: absolute;
+    left: 1292px;
+    top: 2px;
+}
+
+#posteban24{
+    color: white;
+    font-size: 14px;
+;font-family: ZahraRoosta;
+
+
+
+
+}
+
+
+#posteban{
+    position: absolute;
+    left: 700px;
+}
+
+#logo2{
+    position:absolute ;
+    left: 642px;
+}
+
+#divlogo3{
+    position: absolute;
+    top: 4px;
+    left: 100px;
+}
+
+
+#matn3{
+    color: white;
+    font-size: 14px;
+;font-family: ZahraRoosta;
+}
+
+#divmatn3{
+    position: absolute;
+    left: 144px;
+}
+
+#part2{
+    width: 1522px;
+    height: 126px;
+    position: relative;
+    top: 43px;
+}
+
+#divinput{
+    position: absolute;
+    top: 15px;
+    left: 1200px;
+    bottom: 20px;
+}
+
+#inputsearch{
+    outline: none;
+border: none;
+
+    border-radius:16px;
+    width: 200px;
+    height: 50px;
+direction: ltr;
+padding-left:100px;
+
+}
+
+::placeholder{
+    font-size: 20px;
+    color: #706c6c;
+    font-style: oblique;
+;font-family: ZahraRoosta;
+;
+}
+
+#iconesearch{
+    width: 40px;
+    height: 40px;
+    background: url("images/icone search.png")no-repeat;
+    display: block;
+    position: absolute;
+ left: 1463px;
+    top: 20px;
+}
+
+#matn4{
+    font-size: 40px;
+    color: darkgoldenrod;
+
+}
+
+#divmatn4{
+    position:absolute ;
+
+    left: 670px;
+
+}
+
+#matn5{
+    font-size: 40px;
+    color: darkgoldenrod
+}
+
+#divmatn5{
+    position:absolute ;
+
+    left: 650px;
+top: 40px;
+}
+
+#divlogo5{
+    position: absolute;
+    top: 31px;
+    left: 549px;
+}
+
+#divsabad{
+    position: absolute;
+    top: 44px;
+    left: 139px;
+
+}
+
+#divlike{
+    position: absolute;
+    top: 44px;
+    left: 77px
+}
+
+#divuser{
+    position: absolute;
+    top: 44px;
+    left: 14px;
+}
+
+
+#part3{
+    width: 1520px;
+    height: 64px;
+    position: absolute;
+    top: 220px;
+}
+
+
+#line{
+    width: 1520px;
+   height: 1px;
+  background-color: rgba(41, 42, 44, 0);
+    position: absolute;
+    bottom: 80px;
+}
+
+
+#matn6{
+    font-size: 21px;
+    color: rgb(0, 0, 0);
+;font-family: ZahraRoosta;
+
+
+}
+#matn6:hover{
+    color: rgb(224 188 61);;
+}
+
+#divmatn6{
+    position: absolute;
+   bottom: 23px;
+    left: 1165px;
+}
+
+#matn7{
+    font-size: 21px;
+    color: black;
+;font-family: ZahraRoosta;
+}
+
+#divmatn7{
+    position: absolute;
+    bottom: 23px;
+    left: 1024px;
+}
+
+#matn7:hover{
+    color:rgb(224 188 61);; ;
+}
+
+
+
+#matn8{
+    font-size: 21px;
+    color: black;
+;font-family: ZahraRoosta;
+
+}
+
+#divmatn8{
+    position: absolute;
+    bottom: 23px;
+    left: 840px;
+}
+
+
+#matn8:hover{
+    color: rgb(224 188 61);;
+}
+
+#matn9{
+    font-size: 21px;
+    color: black;
+;font-family: ZahraRoosta;
+}
+
+
+#divmatn9{
+    position: absolute;
+    bottom: 23px;
+    left: 677px;
+}
+
+
+#matn9:hover{
+  color: rgb(224 188 61);;;
+}
+
+
+
+#matn10{
+    font-size: 21px;
+    color: black;
+;font-family: ZahraRoosta;
+}
+
+#divmatn10{
+    position: absolute;
+    bottom: 23px;
+    left: 466px;
+
+}
+
+#matn10:hover{
+    color: rgb(224 188 61);;
+}
+
+#matn11{
+    font-size: 21px;
+    color: black;
+;font-family: ZahraRoosta;
+}
+
+#divmatn11{
+    position: absolute;
+    bottom: 23px;
+
+    left: 300px;
+}
+
+#matn11:hover{
+    color: rgb(224 188 61);;
+}
+
+
+
+#matn12{
+    font-size: 21px;
+    color: black;
+;font-family: ZahraRoosta;
+}
+
+#divmatn12{
+    position: absolute;
+    bottom: 23px;
+    left: 120px;
+}
+
+
+#matn12:hover{
+    color: rgb(224 188 61);;
+}
+
+#aks1{
+    position: absolute;
+    top: 19px;
+}
+
+
+
+#matn13{
+    font-size: 80px;
+    color: black;
+;font-family: vazirmatn;
+
+}
+
+
+#divmatn13{
+    position: absolute;
+    top: 60px;
+    left: 190px;
+}
+
+
+
+#matn14{
+    font-size: 34px;
+    color: black;
+;font-family: ZahraRoosta
+}
+
+#divmatn14{
+    position: absolute;
+    top: 200px;
+    left: 350px;
+}
+
+#docme{
+    width: 250px;
+    height: 50px;
+    background-color: #ae7507;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    font-size: 20px;
+    color: white;
+;font-family: ZahraRoosta;
+}
+
+#divdocme{
+    position: absolute;
+top: 293px;
+    left: 335px;
+
+}
+
+#part4{
+    width: 1520px;
+    height: 158px;
+    position: absolute;
+    top: 939px;
+}
+
+
+#divmatn15{
+    position: absolute;
+    top: 84px;
+    left: 1051px;
+}
+
+
+
+#matn15{
+    font-size: 24px;
+    color: black;
+    font-family: ZahraRoosta;
+}
+
+
+
+#divlogo6{
+    position: absolute;
+    left: 1006px;
+  bottom: 23px;
+}
+
+
+#matn16{
+    font-size: 24px;
+    font-family: ZahraRoosta;
+
+}
+#divmatn16{
+    position: absolute;
+    top: 52px;
+    left: 983px;
+}
+
+#divlogo7{
+    position: absolute;
+    left: 972px;
+}
+
+#matn17{
+    font-size: 23px;
+    font-family: ZahraRoosta;
+
+}
+
+#divmatn17{
+    position: absolute;
+    top: 84px;
+    left: 694px;
+}
+
+#divlogo8{
+    position: absolute;
+    left: 649px;
+    top: -14px;
+}
+
+
+#matn18{
+    font-size: 23px;
+    font-family: ZahraRoosta;
+}
+
+#divmatn18{
+    position: absolute;
+    left: 432px;
+    top: 50px;
+}
+
+#divlogo9{
+    position: absolute;
+    left: 425px;
+}
+
+
+#matn19{
+    font-size: 23px;
+    font-family: ZahraRoosta;
+
+
+}
+
+#divmatn19{
+    position: absolute;
+    left: 363px;
+    top: 84px;
+}
+
+#divlogo10{
+    position: absolute;
+    left: 343px;
+    top: 13px;
+}
+#divline2{
+    position: absolute;
+    top: 133px;
+}
+
+#line2{
+    width: 1520px;
+    height: 1px;
+    background-color: rgba(41, 44, 43, 0);
+
+}
+
+#psrt5{
+    width: 1520px;
+    height: 284px;
+    position: absolute;
+    top: 1093px;
+}
+
+#matn20{
+    font-family: ZahraRoosta;
+    font-size: 30px;
+}
+
+
+#divmatn20{
+    position: absolute;
+    left: 600px;
+bottom: 222px;
+}
+
+
+
+#divakspsrt5{
+    position: absolute;
+    left: 155px;
+    top: 37px;
+
+}
+
+
+#divwhite{
+    width: 590px;
+    height: 304px;
+    position: absolute;
+    top: 37px;
+    left: 745px;
+    background-color: rgba(255, 255, 255, 0.45);
+    border-radius: 15px;
+}
+
+#divporfrosh{
+    position: absolute;
+    top: 14px;
+    left: 271px;
+    background-color:  #f5ece4;
+    width: 82px;
+    height: 25px;
+    border-radius: 9px;
+}
+
+#porfrosh{
+    font-size: 22px;
+    font-family: ZahraRoosta;
+    color: rgb(224 188 61);;
+
+}
+
+#div222{
+    position: absolute;
+  bottom: 246px;
+    left: 285px;
+}
+
+
+
+#gardanband{
+    font-size: 40px;
+    font-family: ZahraRoosta;
+}
+
+#divgardanband{
+    position: absolute;
+    left:271px;
+}
+
+
+#moon{
+    font-family: ZahraRoosta;
+    font-size: 40px;
+}
+
+#divmoon{
+    position: absolute;
+    left: 231px;
+}
+
+#matnmoon{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+    color: #615e5e;
+}
+
+
+#divmatnmah{
+    position: absolute;
+    left: 196px;
+    top: 76px;
+}
+
+#matn500{
+  font-family: ZahraRoosta;
+    color: #615e5e;
+    font-size: 20px;
+}
+
+
+#divmatn500{
+    position: absolute;
+    top: 99px;
+    left: 187px;
+
+
+}
+
+
+
+#dokme2{
+    width: 200px;
+    height: 38px;
+    border: none;
+    background-color: #ae7507;
+    border-radius: 12px;
+    font-family: ZahraRoosta;
+    color: white;
+    font-size: 16px;
+}
+
+
+#divdokme2{
+    position: absolute;
+    top: 205px;
+    left: 207px;
+}
+
+
+
+
+#number{
+    font-size: 30px;
+    color: #ae7507 ;
+    font-family: ZahraRoosta;
+}
+
+#divnumber22{
+    position: absolute;
+    top: 120px;
+    left: 229px;
+}
+
+
+
+#detail{
+    font-size: 20px;
+  font-family: ZahraRoosta;
+}
+#divdetail{
+    position: absolute;
+
+    top: 234px;
+left: 254px;
+
+
+}
+
+#part6{
+    position: absolute;
+    top: 1485px;
+    width: 1520px;
+    height: 315px;
+}
+#jadidkaala{
+    font-size: 30px;
+    font-family: ZahraRoosta;
+
+
+
+}
+#divjadidkala{
+    position: absolute;
+    top: -42px;
+    left: 633px;
+}
+
+
+#divakspart6{
+    position: absolute;
+    top: 37px;
+    left: 1057px;
+
+
+
+}
+
+#divaks2{
+    position: absolute;
+    top: 41px;
+    left: 763px;
+}
+
+
+#divaks3{
+    position: absolute;
+    top: 41px;
+    left: 432px;
+}
+
+
+#divaks4{
+    position: absolute;
+    top: 41px;
+    left: 99px;
+
+}
+
+#div1{
+    position: absolute;
+    width: 280px;
+    height: 103px;
+    background-color: white;
+    border-radius: 9px;
+    left: 1061px;top: 210px;
+
+}
+
+
+
+
+#divsabad2{
+    position: absolute;
+    left: 217px;
+    top: 48px;
+}
+
+
+#goshvarh{
+    font-size: 27px;
+    font-family: ZahraRoosta;
+
+
+}
+
+#divgoshvarh{
+    position: absolute;
+    left: 92px;
+    top: -15px;
+}
+
+#number2{
+    font-size: 25px;
+font-family: ZahraRoosta;
+
+    color: #ae7507;
+
+
+
+}
+
+#divnumber2{
+    position: absolute;
+    top: 30px;
+    left: 58px;
+}
+
+#div2{
+    position: absolute;
+    width: 280px;
+    height: 109px;
+    background-color: white;
+    border-radius: 18px;
+    left: -309px;top: -9px;
+}
+
+#dastband{
+    font-size: 27px;
+    font-family: ZahraRoosta;
+}
+
+
+#divdastband{
+    position: absolute;
+    left: 98px;
+    top: -7px;
+}
+
+#divlogosabad3{
+    position: absolute;
+    left: 225px;
+    top: 49px;
+}
+
+#number3{
+  font-size: 25px;
+    color: #ae7507;
+    font-family: ZahraRoosta;
+
+}
+
+
+#divnumber3{
+    position: absolute;
+    left: 71px;
+    top: 31px;
+}
+
+#div3{
+    position: absolute;
+    width: 280px;
+    height: 109px;
+    background-color: white;
+    border-radius: 15px;
+    left: -326px;top: -1px;
+}
+
+
+#gardanband2{
+    font-size: 27px;
+    font-family: ZahraRoosta;
+}
+
+
+#divgardanband2{
+    position: absolute;
+    top: -7px;
+    left: 97px;
+}
+
+#divlogosabad4{
+    position: absolute;
+    left: 223px;
+    top: 49px;
+}
+
+#number4{
+    font-size: 25px;
+    color: #ae7507;
+    font-family: ZahraRoosta;
+}
+
+#divnumber4{
+    position: absolute;
+    top: 25px;
+    left: 64px;
+}
+
+#div4{
+    position: absolute;
+    width: 280px;
+    height: 109px;
+    background-color: white;
+    border-radius: 15px;
+    left: -336px;top: -1px;
+}
+
+#angoshtar{
+    font-size: 27px;
+    font-family: ZahraRoosta;
+}
+
+#divangoshtar{
+    position: absolute;
+    top: -4px;
+    left: 95px;
+}
+
+
+#divlogosabad5{
+    position: absolute;
+    left: 225px;
+    top: 49px;
+}
+
+#number5{
+    font-size: 27px;
+    color: #ae7507;
+    font-family: ZahraRoosta;
+}
+
+
+#divnumber5{
+    position: absolute;
+    top: 28px;
+    left: 57px;
+}
+
+
+
+#part7{
+    width: 1520px;
+    height: 180px;
+    position: absolute;
+    top: 149px;
+    left: -426px;
+    right: 0px;
+}
+
+
+
+#divpart7{
+    width: 226px;
+    height: 127px;
+    background-color: #f9f8f3;
+    border-radius: 9px;
+    position: absolute;
+    left: 1090px;
+    top: 15px;
+}
+
+
+#logoposhtebani{
+    position: absolute;
+    top: 6px;
+    left: 82px;
+}
+
+
+
+
+#matnpostebani{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+}
+
+
+
+
+#divmatnposteban{
+    position: absolute;
+
+top: 33px;
+    left: 39px;
+}
+
+
+#pasogh{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: gray;
+}
+#divpasogh{
+    position: absolute;
+    top: 60px;
+    left: 33px;
+}
+
+#everynight{
+    font-size: 17px;
+    color: gray;
+    font-family: ZahraRoosta;
+}
+
+#diveverynight{
+    position: absolute;
+    top: 82px;
+    left: 81px;
+}
+
+
+#divbastbandi{
+    width: 226px;
+    height: 127px;
+    background-color: #f9f8f3;
+    border-radius: 9px;
+    position: absolute;
+    left: 779px;
+    top: 15px;
+}
+#box{
+    position: absolute;
+    top: 7px;
+    left: 79px;
+}
+
+
+#gift{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+}
+
+#divgift{
+    position: absolute;
+    left: 50px;
+    top: 30px;
+}
+
+
+#gift2{
+    font-size: 17px;
+    color: gray;
+    font-family: ZahraRoosta;
+}
+
+#divgift2{
+    position: absolute;
+    top: 61px;
+    left: 33px;
+}
+
+#gift3{
+    font-size: 17px;
+    color: gray;
+    font-family: ZahraRoosta;
+}
+
+
+#divgift3{
+    position: absolute;
+    top: 80px;
+    left: 91px;
+}
+
+
+#paysafe{
+    width: 226px;
+    height: 127px;
+    background-color: #f9f8f3;
+    border-radius: 9px;
+    position: absolute;
+    left: -338px;
+    top: -1px;
+}
+
+
+#divpaylogo{
+    position: absolute;
+    top: 13px;
+    left: 86px;
+}
+
+#matnpay{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+}
+
+#divpay{
+    position: absolute;
+    top: 27px;
+    left:67px;
+}
+
+#onlinematn{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+
+    color: gray;
+
+}
+
+
+#divonlinematn{
+    position: absolute;
+    top: 58px;
+    left: 53px;
+}
+
+
+
+#card{
+font-size: 17px;
+    color: grey;
+    font-family: ZahraRoosta;
+
+}
+
+#divcard{
+    position: absolute;
+    top: 80px;
+    left: 40px;
+}
+
+
+
+#send{
+    width: 226px;
+    height: 127px;
+    background-color: #f9f8f3;
+    border-radius: 9px;
+  position: absolute;
+    left: 96px;
+    top: 16px;
+}
+
+#divtrack{
+    position: absolute;
+    top: 16px;
+    left: 78px;
+}
+
+#sendrapidly{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+}
+
+
+#divrapidly{
+    position: absolute;
+    top: 27px;
+    left: 66px;
+}
+
+#sendallworld{
+    font-size: 17px;
+    color: grey;
+    font-family: ZahraRoosta;
+}
+
+
+#divallworld{
+    position: absolute;
+    top: 57px;
+    left: 48px;
+}
+
+#fastest\ time{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: grey;
+}
+
+#fasdtest\ time{
+    position: absolute;
+    top: 76px;
+    left: 53px;
+}
+
+
+
+#part8{
+    width: 1522px;
+    height: 210px;
+    position: absolute;
+    top: 175px;
+    background-color: #171818;
+
+}
+
+
+#dastband2{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+    color: white;
+}
+
+
+#divdastband2{
+    position: absolute;
+    top: 2px;
+    left: 832px;
+
+}
+
+
+
+#ango1{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+#divango1{
+    position: absolute;
+
+    top: 48px;
+    left: 883px;
+}
+
+#gr1{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+#divgr1{
+
+
+        position: absolute;
+
+        top: 77px;
+        left: 884px;
+}
+
+
+
+#dast1{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+#divdast1{
+    position: absolute;
+
+    top: 105px;
+    left: 883px;
+}
+
+#gosh2{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+
+#divgoshvarh2{
+    position: absolute;
+
+    top: 131px;
+    left: 879px;
+
+
+}
+
+#clock{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+
+#divclock{
+    position: absolute;
+
+    top: 24px;
+    left: 10px;
+
+}
+
+#importantlink{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+    color: white;
+}
+
+
+#divimportantlink{
+    position: absolute;
+
+    top: -129px;
+left: -388px;
+
+
+}
+
+
+#aboutus{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+
+#about{
+    position: absolute;
+
+    top: -88px;
+
+    left: -335px;
+
+
+
+}
+
+
+
+#callus{
+    font-size: 17px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+
+#call{
+    position: absolute;
+
+    top: -66px;
+
+    left: -341px;
+
+}
+
+#matnabout{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+
+#matnabout1{
+    position: absolute;
+
+    top: -128px;
+
+    left: -725px;
+
+}
+
+#divdiscription{
+    font-size: 19px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+#divdiscription{
+    position: absolute;
+
+    top: -92px;
+
+    right: -207px;
+    left: -867px;
+}
+
+#moment{
+    font-size: 20px;
+    font-family: ZahraRoosta;
+    color: #eceefd;
+}
+
+
+
+#divmoment{
+    position: absolute;
+
+    top: -63px;
+
+    right: -207px;
+    left: -814px;
+}
